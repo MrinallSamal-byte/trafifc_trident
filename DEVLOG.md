@@ -4,3 +4,4 @@
 - 2026-02-18: Short session today: reviewed pending tweaks and kept the scope small.
 - 2026-03-07: Thought a bit about how to keep the README from growing too long.
 - 2026-03-18: Small catch-up session: read the latest notes and added one thought.
+- 2026-03-20: Read through the latest notes and trimmed anything already handled.
