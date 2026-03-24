@@ -14,3 +14,4 @@
 - 2026-06-05: Reviewed the folder tree and confirmed the notes match what is actually there.
 - 2026-06-19: Checked the build steps locally; everything behaved as expected.
 - 2026-12-31: removed a couple of duplicate bullets from the notes.
+- 2026-03-24: Thought about simplifying a helper or two; nothing urgent, just noted it down.
