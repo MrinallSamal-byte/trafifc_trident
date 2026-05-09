@@ -7,3 +7,4 @@
 - 2026-03-20: Read through the latest notes and trimmed anything already handled.
 - 2026-03-25: Brief session: organised notes and noted what to pick up next.
 - 2026-05-05: Spent a little time reviewing recent changes and checking nothing obvious was missed.
+- 2026-05-09: Took stock of what is done and what is still open in this repo.
