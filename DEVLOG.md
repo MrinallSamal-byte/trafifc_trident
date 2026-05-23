@@ -9,3 +9,4 @@
 - 2026-05-05: Spent a little time reviewing recent changes and checking nothing obvious was missed.
 - 2026-05-09: Took stock of what is done and what is still open in this repo.
 - 2026-05-20: Kept the notes tight today; nothing major to report.
+- 2026-05-23: Reviewed my todo list for this project and trimmed it down to the essentials.
