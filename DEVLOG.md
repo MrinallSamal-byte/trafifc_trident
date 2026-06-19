@@ -12,3 +12,4 @@
 - 2026-05-23: Reviewed my todo list for this project and trimmed it down to the essentials.
 - 2026-05-26: Looked at how similar small projects structure their docs for ideas.
 - 2026-06-05: Reviewed the folder tree and confirmed the notes match what is actually there.
+- 2026-06-19: Checked the build steps locally; everything behaved as expected.
