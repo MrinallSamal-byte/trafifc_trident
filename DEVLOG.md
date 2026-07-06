@@ -17,3 +17,4 @@
 - 2026-03-24: Thought about simplifying a helper or two; nothing urgent, just noted it down.
 - 2026-06-29: Looked through the recent changes once more before moving on.
 - 2026-06-30: Kept things short today: just a review pass and a note for next time.
+- 2026-07-06: Took a quick look at recent activity to decide what to do next.
