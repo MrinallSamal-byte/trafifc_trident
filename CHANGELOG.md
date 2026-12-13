@@ -1,0 +1,106 @@
+# Changelog
+
+## December 2026
+
+Documentation improvement series (docs-only PRs). Each entry is one merged PR from this series.
+
+- 2026-01-01: Add dqn network operations handbook note (Dec 2026 docs #001).
+- 2026-01-04: Add replay buffer operations handbook note (Dec 2026 docs #002).
+- 2026-01-08: Add dqn trainer operations handbook note (Dec 2026 docs #003).
+- 2026-01-11: Add dqn controller operations handbook note (Dec 2026 docs #004).
+- 2026-01-15: Add rule-based controller operations handbook note (Dec 2026 docs #005).
+- 2026-01-18: Add timer controller operations handbook note (Dec 2026 docs #006).
+- 2026-01-22: Add traffic light simulation operations handbook note (Dec 2026 docs #007).
+- 2026-01-25: Add vehicle simulation operations handbook note (Dec 2026 docs #008).
+- 2026-01-29: Add road network simulation operations handbook note (Dec 2026 docs #009).
+- 2026-02-01: Add environment simulation operations handbook note (Dec 2026 docs #010).
+- 2026-02-05: Add collision simulation operations handbook note (Dec 2026 docs #011).
+- 2026-02-08: Add dashboard visualization operations handbook note (Dec 2026 docs #012).
+- 2026-02-12: Add renderer visualization operations handbook note (Dec 2026 docs #013).
+- 2026-02-15: Add analytics metrics operations handbook note (Dec 2026 docs #014).
+- 2026-02-19: Add arduino hardware bridge operations handbook note (Dec 2026 docs #015).
+- 2026-02-22: Add settings configuration operations handbook note (Dec 2026 docs #016).
+- 2026-02-26: Add main application entry operations handbook note (Dec 2026 docs #017).
+- 2026-03-01: Add training entry point operations handbook note (Dec 2026 docs #018).
+- 2026-03-05: Add demo script operations handbook note (Dec 2026 docs #019).
+- 2026-03-08: Add collision tests operations handbook note (Dec 2026 docs #020).
+- 2026-03-12: Add dqn network troubleshooting guide note (Dec 2026 docs #021).
+- 2026-03-15: Add replay buffer troubleshooting guide note (Dec 2026 docs #022).
+- 2026-03-19: Add dqn trainer troubleshooting guide note (Dec 2026 docs #023).
+- 2026-03-22: Add dqn controller troubleshooting guide note (Dec 2026 docs #024).
+- 2026-03-26: Add rule-based controller troubleshooting guide note (Dec 2026 docs #025).
+- 2026-03-29: Add timer controller troubleshooting guide note (Dec 2026 docs #026).
+- 2026-04-02: Add traffic light simulation troubleshooting guide note (Dec 2026 docs #027).
+- 2026-04-05: Add vehicle simulation troubleshooting guide note (Dec 2026 docs #028).
+- 2026-04-09: Add road network simulation troubleshooting guide note (Dec 2026 docs #029).
+- 2026-04-12: Add environment simulation troubleshooting guide note (Dec 2026 docs #030).
+- 2026-04-16: Add collision simulation troubleshooting guide note (Dec 2026 docs #031).
+- 2026-04-19: Add dashboard visualization troubleshooting guide note (Dec 2026 docs #032).
+- 2026-04-23: Add renderer visualization troubleshooting guide note (Dec 2026 docs #033).
+- 2026-04-26: Add analytics metrics troubleshooting guide note (Dec 2026 docs #034).
+- 2026-04-30: Add arduino hardware bridge troubleshooting guide note (Dec 2026 docs #035).
+- 2026-05-03: Add settings configuration troubleshooting guide note (Dec 2026 docs #036).
+- 2026-05-07: Add main application entry troubleshooting guide note (Dec 2026 docs #037).
+- 2026-05-10: Add training entry point troubleshooting guide note (Dec 2026 docs #038).
+- 2026-05-14: Add demo script troubleshooting guide note (Dec 2026 docs #039).
+- 2026-05-17: Add collision tests troubleshooting guide note (Dec 2026 docs #040).
+- 2026-05-21: Add dqn network accessibility checklist note (Dec 2026 docs #041).
+- 2026-05-24: Add replay buffer accessibility checklist note (Dec 2026 docs #042).
+- 2026-05-28: Add dqn trainer accessibility checklist note (Dec 2026 docs #043).
+- 2026-05-31: Add dqn controller accessibility checklist note (Dec 2026 docs #044).
+- 2026-06-04: Add rule-based controller accessibility checklist note (Dec 2026 docs #045).
+- 2026-06-07: Add timer controller accessibility checklist note (Dec 2026 docs #046).
+- 2026-06-11: Add traffic light simulation accessibility checklist note (Dec 2026 docs #047).
+- 2026-06-14: Add vehicle simulation accessibility checklist note (Dec 2026 docs #048).
+- 2026-06-18: Add road network simulation accessibility checklist note (Dec 2026 docs #049).
+- 2026-06-21: Add environment simulation accessibility checklist note (Dec 2026 docs #050).
+- 2026-06-25: Add collision simulation accessibility checklist note (Dec 2026 docs #051).
+- 2026-06-28: Add dashboard visualization accessibility checklist note (Dec 2026 docs #052).
+- 2026-07-02: Add renderer visualization accessibility checklist note (Dec 2026 docs #053).
+- 2026-07-05: Add analytics metrics accessibility checklist note (Dec 2026 docs #054).
+- 2026-07-09: Add arduino hardware bridge accessibility checklist note (Dec 2026 docs #055).
+- 2026-07-12: Add settings configuration accessibility checklist note (Dec 2026 docs #056).
+- 2026-07-16: Add main application entry accessibility checklist note (Dec 2026 docs #057).
+- 2026-07-19: Add training entry point accessibility checklist note (Dec 2026 docs #058).
+- 2026-07-23: Add demo script accessibility checklist note (Dec 2026 docs #059).
+- 2026-07-26: Add collision tests accessibility checklist note (Dec 2026 docs #060).
+- 2026-07-30: Add dqn network testing notes note (Dec 2026 docs #061).
+- 2026-08-02: Add replay buffer testing notes note (Dec 2026 docs #062).
+- 2026-08-06: Add dqn trainer testing notes note (Dec 2026 docs #063).
+- 2026-08-09: Add dqn controller testing notes note (Dec 2026 docs #064).
+- 2026-08-13: Add rule-based controller testing notes note (Dec 2026 docs #065).
+- 2026-08-16: Add timer controller testing notes note (Dec 2026 docs #066).
+- 2026-08-20: Add traffic light simulation testing notes note (Dec 2026 docs #067).
+- 2026-08-23: Add vehicle simulation testing notes note (Dec 2026 docs #068).
+- 2026-08-27: Add road network simulation testing notes note (Dec 2026 docs #069).
+- 2026-08-30: Add environment simulation testing notes note (Dec 2026 docs #070).
+- 2026-09-03: Add collision simulation testing notes note (Dec 2026 docs #071).
+- 2026-09-06: Add dashboard visualization testing notes note (Dec 2026 docs #072).
+- 2026-09-10: Add renderer visualization testing notes note (Dec 2026 docs #073).
+- 2026-09-13: Add analytics metrics testing notes note (Dec 2026 docs #074).
+- 2026-09-17: Add arduino hardware bridge testing notes note (Dec 2026 docs #075).
+- 2026-09-20: Add settings configuration testing notes note (Dec 2026 docs #076).
+- 2026-09-23: Add main application entry testing notes note (Dec 2026 docs #077).
+- 2026-09-27: Add training entry point testing notes note (Dec 2026 docs #078).
+- 2026-09-30: Add demo script testing notes note (Dec 2026 docs #079).
+- 2026-10-04: Add collision tests testing notes note (Dec 2026 docs #080).
+- 2026-10-07: Add dqn network maintenance checklist note (Dec 2026 docs #081).
+- 2026-10-11: Add replay buffer maintenance checklist note (Dec 2026 docs #082).
+- 2026-10-14: Add dqn trainer maintenance checklist note (Dec 2026 docs #083).
+- 2026-10-18: Add dqn controller maintenance checklist note (Dec 2026 docs #084).
+- 2026-10-21: Add rule-based controller maintenance checklist note (Dec 2026 docs #085).
+- 2026-10-25: Add timer controller maintenance checklist note (Dec 2026 docs #086).
+- 2026-10-28: Add traffic light simulation maintenance checklist note (Dec 2026 docs #087).
+- 2026-11-01: Add vehicle simulation maintenance checklist note (Dec 2026 docs #088).
+- 2026-11-04: Add road network simulation maintenance checklist note (Dec 2026 docs #089).
+- 2026-11-08: Add environment simulation maintenance checklist note (Dec 2026 docs #090).
+- 2026-11-11: Add collision simulation maintenance checklist note (Dec 2026 docs #091).
+- 2026-11-15: Add dashboard visualization maintenance checklist note (Dec 2026 docs #092).
+- 2026-11-18: Add renderer visualization maintenance checklist note (Dec 2026 docs #093).
+- 2026-11-22: Add analytics metrics maintenance checklist note (Dec 2026 docs #094).
+- 2026-11-25: Add arduino hardware bridge maintenance checklist note (Dec 2026 docs #095).
+- 2026-11-29: Add settings configuration maintenance checklist note (Dec 2026 docs #096).
+- 2026-12-02: Add main application entry maintenance checklist note (Dec 2026 docs #097).
+- 2026-12-06: Add training entry point maintenance checklist note (Dec 2026 docs #098).
+- 2026-12-09: Add demo script maintenance checklist note (Dec 2026 docs #099).
+- 2026-12-13: Add collision tests maintenance checklist note (Dec 2026 docs #100).
